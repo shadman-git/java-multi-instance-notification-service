@@ -1,0 +1,27 @@
+# IDE
+.vscode/
+
+# Kiro (specs and steering)
+.kiro/
+
+# Documentation
+docs/
+
+# Build outputs
+target/
+
+# IDE files
+*.iml
+*.idea/
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment (if using application.yml with secrets)
+application-local.yml
+application-secrets.yml
